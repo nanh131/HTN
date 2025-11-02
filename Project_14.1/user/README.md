@@ -74,3 +74,5 @@ if(uxBits & BIT_LED1)
 - Khi nhận được bit đảo trạng thái LED `(GPIOA->ODR ^= GPIO_Pin_x`), delay 300ms để LED nhấp nháy.
 
 ## Video mô phỏng
+> https://www.youtube.com/shorts/8uV8jSzU9kM
+
